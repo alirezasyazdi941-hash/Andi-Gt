@@ -49,3 +49,10 @@ npm run build
 - `import-footprints.mjs` — offline footprint merge (see `IMPORT-FOOTPRINTS.md`, `COVERAGE_NOTE.md`)
 - `tools-registry.json` — tool registry
 - `DECISION-00x-*.md` — Build-Before-Buy decision log
+  <p align="center">
+  <strong>Learn. Experiment. Compare. Understand.</strong>
+  <br>
+  <em>از شناخت الگوریتم‌ها تا درک عمیق رفتار آن‌ها.</em>
+</p>
+
+
