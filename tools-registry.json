@@ -1,0 +1,33 @@
+{
+  "tools": [
+    {
+      "id": "import-footprints",
+      "version": "0.1.0",
+      "purpose": "Offline merge of open building footprints into andimeshk_core.json within bbox 32.435–32.478N, 48.325–48.378E",
+      "interface": "CLI: node import-footprints.mjs --input <geojson> [--core andimeshk_core.json] [--dry-run]",
+      "dependencies": [],
+      "permissions": [
+        "filesystem:read",
+        "filesystem:write"
+      ],
+      "tests": [
+        "round-trip: andimeshk_osm_buildings.geojson -> 0 added"
+      ],
+      "docs": "IMPORT-FOOTPRINTS.md",
+      "network": false
+    },
+    {
+      "id": "validate-catalog",
+      "version": "1.0.0",
+      "purpose": "Sanity-check VehicleCatalog fields and units",
+      "interface": "import { validateCatalog } from './VehicleCatalog'",
+      "dependencies": [],
+      "permissions": [],
+      "tests": [
+        "unit: validateCatalog returns [] on current data"
+      ],
+      "docs": "VehicleCatalog.ts",
+      "network": false
+    }
+  ]
+}

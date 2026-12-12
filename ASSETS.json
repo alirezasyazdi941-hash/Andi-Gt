@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "generated": "2026-12-12",
+  "author": "Alireza Pourhossein Yazdi",
+  "assets": [
+    {
+      "name": "OpenStreetMap road & building data (Andimeshk extract)",
+      "creator": "OpenStreetMap contributors",
+      "sourceUrl": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL-1.0",
+      "retrieved": "2025–2026",
+      "modifications": "Clipped to Andimeshk core bbox; converted to project JSON",
+      "usedIn": [
+        "RoadNetwork",
+        "BuildingGenerator",
+        "CityDataLoader"
+      ]
+    },
+    {
+      "name": "SRTM elevation (region)",
+      "creator": "NASA / USGS SRTM",
+      "sourceUrl": "https://www2.jpl.nasa.gov/srtm/",
+      "license": "Public Domain (US Government work)",
+      "retrieved": "2025",
+      "modifications": "Sampled for Andimeshk DEM",
+      "usedIn": [
+        "TerrainLoader"
+      ]
+    },
+    {
+      "name": "Kenney Car Kit (sedan, suv, taxi, police, hatchback, truck, van)",
+      "creator": "Kenney (www.kenney.nl)",
+      "sourceUrl": "https://kenney.nl/assets/car-kit",
+      "license": "CC0-1.0",
+      "retrieved": "2026-12-12",
+      "modifications": "Selected GLB subset copied to repo root as kenney-*.glb (texture embedded)",
+      "usedIn": [
+        "VehicleModel optional glTF path",
+        "TrafficSystem visual variety"
+      ]
+    },
+    {
+      "name": "Microsoft Global ML Building Footprints (Iran tiles evaluated)",
+      "creator": "Microsoft Bing Maps",
+      "sourceUrl": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+      "license": "CDLA-Permissive-2.0",
+      "retrieved": "2026-12-12",
+      "modifications": "Tiles inspected; no usable intersection with Andimeshk bbox — not merged",
+      "usedIn": [
+        "tools/import-footprints coverage research only"
+      ]
+    }
+  ],
+  "notes": "No Google Maps / Google Earth / Google 3D Tiles data or imagery is used. All third-party 3D models must be CC0 or CC-BY (or equivalent) and registered here before use. Procedural vehicle and pedestrian meshes are original project code."
+}
