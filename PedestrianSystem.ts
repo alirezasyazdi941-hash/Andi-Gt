@@ -234,7 +234,7 @@ export class PedestrianSystem {
 
       const x = s.ax + (s.bx - s.ax) * t + nx * ped.side * sidewalkOffset;
       const z = s.az + (s.bz - s.az) * t + nz * ped.side * sidewalkOffset;
-      const y = this.terrain.sampleHeight(x, z) + 0.02;
+      const y = this.terrain.getHeightAt(x, z) + 0.02;
 
       // Respawn / reverse when leaving segment or too far
       if (ped.progress > 1 || ped.progress < 0 || distToPlayer > 220) {
